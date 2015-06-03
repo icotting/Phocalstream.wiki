@@ -7,7 +7,9 @@ Users can create their own custom collections by saving Phocalstream photos or c
 
 #### Edit Collection
 If you would like to remove photos from your user collection, simply click the <strong>Edit</strong> button in the top left corner. This will take you to a screen where you can see every photo in your collection. Clicking the <strong>X</strong> in the top right corner will black out the image; if you save the collection at this point that image will be removed. You are free to discard or save your changes at any point.
+[[images/userCollectionsEdit.png]]
 
 #### Publishing
 If you would like to make a collection public, click <strong>Edit</strong> in the top left corner, then click the blue <strong>Publish</strong> button. This button should turn green; your collection can now be viewed by others!
-If you would like to share your collection, simply go back to your list of User Collections, click <strong>View Images</strong> and copy the URL in your web browser. 
+If you would like to share your collection, simply go back to your list of User Collections, click <strong>View Images</strong> and copy the URL in your web browser.
+[[images/userCollectionsPublish.png]] 
