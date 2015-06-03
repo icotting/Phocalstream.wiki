@@ -1,4 +1,4 @@
 - [About](Home)
 - [User Accounts](UserAccounts)
-- [User Collections](User)
+- [User Collections](UserCollections)
 - [Timelapse Movies](Timelapse)
