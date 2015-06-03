@@ -1,6 +1,6 @@
 - [About](Home)
 - Users
- - [User Accounts](UserAccounts)
- - [User Collections](UserCollections)
- - [User Camera Sites](UserSites)
+ - [Accounts](UserAccounts)
+ - [Collections](UserCollections)
+ - [Camera Sites](UserSites)
 - [Timelapse Movies](Timelapse)
