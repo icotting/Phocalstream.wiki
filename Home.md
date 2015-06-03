@@ -1,3 +1,3 @@
 Welcome to the Phocalstream wiki!
 
-[Publish User Collections](~/User)
+[Publish User Collections](/User)
