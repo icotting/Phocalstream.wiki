@@ -1,5 +1,3 @@
 - [About](Home)
-- [User](User)
- - [Collections](User)
- - [Camera Sites](User)
+- [User Collections](User)
 - [Timelapse Movies](Timelapse)
