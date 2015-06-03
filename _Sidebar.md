@@ -2,4 +2,4 @@
 - [User](User)
  - [Collections](User)
  - [Camera Sites](User)
-- [Timelapse Movies](Timelapse Movies)
+- [Timelapse Movies](Timelapse)
