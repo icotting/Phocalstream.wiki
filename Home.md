@@ -1,3 +1,4 @@
 Welcome to the Phocalstream wiki!
 
-[Publish User Collections](User)
+[User Collections](User)
+[Timelapse Movies](Timelapse)
