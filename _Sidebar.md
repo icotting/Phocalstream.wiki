@@ -1,4 +1,4 @@
 - [About](Home)
 - [User](User)
- - [Collections](UserCollections)
- - [Camera Sites](UserCameraSites)
+ - [Collections](User)
+ - [Camera Sites](User)
